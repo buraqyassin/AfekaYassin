@@ -1,0 +1,178 @@
+/* ===== עיצוב בסיסי לכל האתר ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* רקע בהיר "אסייתי" – לבן לכיוון אפרסק */
+    background: linear-gradient(to bottom, #ffffff, #ffe9d6);
+}
+
+/* מסגרת מרכזית לכל הדפים */
+#wrapper {
+    width: 1000px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px 30px;
+    border: 2px solid #f0c8a0;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+/* ===== כותרת בדף הבית ===== */
+
+#header {
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f7d3a7;
+    position: relative;
+}
+
+#mainTitle {
+    margin: 0;
+    color: #c0392b;     /* אדום חם */
+}
+
+#subtitle {
+    margin: 5px 0 0 0;
+    color: #555555;
+    font-size: 14px;
+}
+
+/* ===== תפריט ניווט בדף הבית ===== */
+
+#nav {
+    margin-top: 15px;
+    text-align: center;
+}
+
+#menuList {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+#menuList li {
+    display: inline-block;
+    margin: 5px;
+}
+
+#menuList a {
+    display: inline-block;
+    padding: 6px 14px;
+    text-decoration: none;
+    background-color: #b22222;     /* אדום כהה */
+    color: #fff8e1;
+    border-radius: 18px;
+    border: 1px solid #7f1d1d;
+    font-size: 13px;
+}
+
+#menuList a:hover {
+    background-color: #ff7043;     /* כתום */
+    color: #ffffff;
+}
+
+/* ===== תמונה עם MAP בדף הבית ===== */
+
+#imageSection {
+    margin-top: 15px;
+    text-align: center;
+    position: relative; /* כדי שטקסט הטיפ יהיה ממוקם ביחס לתמונה */
+}
+
+#mainImage {
+    max-width: 100%;
+    border-radius: 12px;
+    border: 4px solid #f7d3a7;
+}
+
+/* טקסט קטן מעל התמונה – משתמש ב-position */
+#mapNote {
+    position: absolute;
+    top: 0;
+    left: 30px;
+    background-color: rgba(255, 248, 225, 0.9);
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    border: 1px solid #f0c8a0;
+}
+
+/* ===== עיצוב דפי המנות (site1..5) ===== */
+
+/* כל הדפים משתמשים באותו wrapper, אז אין צורך נוסף */
+
+/* כותרות הדף */
+#dishTitle {
+    text-align: center;
+    color: #b22222;
+    margin-bottom: 4px;
+}
+
+#dishSubtitle {
+    text-align: center;
+    color: #555555;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+/* טבלת פריסת התוכן – תמונה מימין, טקסט משמאל */
+#dishTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#dishTable td {
+    vertical-align: top;
+    padding: 10px;
+}
+
+/* תא טקסט */
+#dishTextCell {
+    background-color: #fff7ec;
+    border-radius: 10px;
+    border: 1px solid #f0c8a0;
+}
+
+/* תא תמונה */
+#dishImageCell {
+    text-align: center;
+}
+
+/* תמונת המנה */
+#dishImage {
+    max-width: 320px;
+    border-radius: 12px;
+    border: 3px solid #f7d3a7;
+}
+
+/* כותרות משנה בתוך תא הטקסט */
+#dishTextCell h3 {
+    margin-bottom: 5px;
+    color: #8b0000;
+}
+
+/* רשימות מרכיבים ותוספות */
+#dishTextCell ul {
+    margin-top: 4px;
+    margin-bottom: 10px;
+}
+
+/* פסקת חזרה לדף הבית */
+#backHome {
+    margin-top: 18px;
+    text-align: center;
+}
+
+#backHome a {
+    text-decoration: none;
+    color: #1565c0;
+    font-weight: bold;
+}
+
+#backHome a:hover {
+    text-decoration: underline;
+}

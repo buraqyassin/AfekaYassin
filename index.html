@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>מסע קולינרי למזרח הרחוק</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="wrapper">
+
+    <div id="header">
+        <h1 id="mainTitle">מסע קולינרי למזרח הרחוק</h1>
+        <p id="subtitle">לחצו על הצלחת בתמונה כדי לעבור לדף שלה</p>
+    </div>
+
+    <!-- תמונה ראשית עם מפת לחיצות -->
+    <div id="imageSection">
+        <p id="mapNote">טיפ: עברי עם העכבר על הצלחות ולחצי ✨</p>
+
+        <img id="mainImage"
+             src="https://files.mishloha.co.il/files/rest_header/MNRH_615085_1673853646528.png"
+             width = 700
+             height = 400
+             alt="מגש מנות אסייתיות"
+             usemap="#foodmap">
+
+        <!-- מפת הלחיצות -->
+        <map name="foodmap">
+
+            <!-- מרק – קערה בצד שמאל למעלה -->
+            <area shape="rect"
+                  coords="0,0,120,200"
+                  href="male5.html"
+                  alt="מרק קוקוס תאילנדי">
+
+            <!-- נודלס – צלחת למטה מימין -->
+            <area shape="rect"
+                  coords="550,230,680,390"
+                  href="male1.html"
+                  alt="נודלס מוקפץ עם ירקות">
+
+            <!-- עוף+אורז – צלחת למטה משמאל -->
+            <area shape="rect"
+                  coords="0,200,250,400"
+                  href="male2.html"
+                  alt="עוף מוקפץ עם אורז וביצה">
+
+            <!-- פלטת סושי – באמצע -->
+            <area shape="rect"
+                  coords="300,100,450,320"
+                  href="male4.html"
+                  alt="פלטת סושי וסשימי">
+
+            <!-- טמפורה – צלחת שחורה מאורכת ליד המרכז -->
+            <area shape="rect"
+                  coords="400,200,530,390"
+                  href="male3.html"
+                  alt="אצבעות עוף בטמפורה">
+
+                   <!-- מנה לא בתפריט -->
+             <area shape="rect"
+                  coords="150,0,250,200"
+                  href="javascript:alert('⚠ המנה הזו אינה קיימת בתפריט');"
+                  alt="המנה לא בתפריט ">
+
+                <!-- מנה לא בתפריט -->
+            <area shape="rect"
+            coords="400,0,650,200"
+            href="javascript:alert('⚠ המנה הזו אינה קיימת בתפריט');"
+            alt="המנה לא בתפריט">
+
+        </map>
+    </div>
+
+</div>
+
+</body>
+</html>
+
